@@ -33,6 +33,8 @@ The kit's blueprints use these names:
 | `socials`    | Social profile tab           |
 | `media`      | Media tabs                   |
 | `faqs`       | FAQ tabs                     |
+| `blocks`     | Blocks tabs                  |
+| `layout`     | Layout tabs                  |
 
 Reference an icon by its name in a blueprint:
 

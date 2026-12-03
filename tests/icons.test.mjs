@@ -21,7 +21,18 @@ test("required icons register usable SVG fragments", () => {
     },
   })
   assert.equal(registration.name, "zeimoto/icons")
-  for (const name of ["main", "visibility", "identity", "manifest", "entries", "socials", "media", "faqs"]) {
+  for (const name of [
+    "main",
+    "visibility",
+    "identity",
+    "manifest",
+    "entries",
+    "socials",
+    "media",
+    "faqs",
+    "blocks",
+    "layout",
+  ]) {
     assert.match(registration.config.icons[name], /<path[^>]+d="[^"]+"/)
     assert.doesNotMatch(registration.config.icons[name], /<script|onload=/i)
   }
